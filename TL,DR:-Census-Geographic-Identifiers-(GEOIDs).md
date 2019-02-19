@@ -6,9 +6,9 @@ Census tract GEOID codes add specificity as the GEOID gets longer. More informat
 
 To extend the example for a state-specific entity: A [fire occurred recently at the 2900 block of Brierdale Lane in Bowie, Maryland](http://www.fox5dc.com/news/local-news/prince-george-s-county-fire-investigating-2-alarm-fire-at-recycling-facility). From the handy-dandy [Census GeoCoder application](https://geocoding.geo.census.gov/geocoder/geographies/address?form) we have the GEOID of the area as: `24033800504`, which translates as: 
 
-*`    24` - State FIPS code for Maryland
-*`   033` - County FIPS code for Prince George’s County
-*`800504` - Census Tract number.
+* `    24` - State FIPS code for Maryland
+* `   033` - County FIPS code for Prince George’s County
+* `800504` - Census Tract number.
 
 As a general rule, however, CENSUS TRACTS ARE MUCH SMALLER THAN ZIP CODES. Take, for instance, the tracts contained within ZIP code 20715 in Bowie, Maryland:
 ```
