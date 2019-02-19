@@ -27,6 +27,6 @@ As a general rule, however, CENSUS TRACTS ARE MUCH SMALLER THAN ZIP CODES. Take,
 ```
 (NB: each of the 8 tracts within the 20715 ZIP Code, the state, county, and tract code are separated and then aggregated in the next column.)
 
-##PUBLIC USE MICRODATA AREAS
+## PUMAs
 PUMAs are [Public Use Microdata Areas](https://www.census.gov/geo/reference/puma.html). According to the Census: PUMAs are a collection of counties or tracts within counties with more than 100,000 people. In practice, most of these places will more generous than the 100,000 allotment. For example, Nebraska (population 1.9 million) has eight-ish PUMAs. Isolating the PUMAs in the relationship file (see data table) will provide more information as to PUMA counts, but the easiest way to think of them is as regions or groups of smaller counties.
 
